@@ -23,7 +23,3 @@ cd e2e-web-tests
 ```
 
 This will execute all the tests using your local Chrome browser. For more information on the different command line options read [here](https://github.com/lafourchette/e2e-web-tests/wiki/Command-line-arguments).
-
-## Executing tests
-
-All the different ways to execute the automated tests are described in our wiki: [Running tests](https://github.com/lafourchette/e2e-web-tests/wiki/Running-tests)
