@@ -21,5 +21,3 @@ git clone clone https://github.com/alandiaz08/e2e-web-framework.git
 cd e2e-web-tests
 ./gradlew test -Dbrowser=chrome
 ```
-
-This will execute all the tests using your local Chrome browser. For more information on the different command line options read [here](https://github.com/lafourchette/e2e-web-tests/wiki/Command-line-arguments).
