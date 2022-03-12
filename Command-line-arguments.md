@@ -4,7 +4,6 @@
 | -Denvironment      | Environment where the tests will be executed. | Possible values are: prod, preprod. Default value: preprod |
 | -Ddomain      | Domain of WebNextGen where the tests will be executed. | The list of domains are defined in [config/preprod.yaml](https://github.com/lafourchette/e2e-web-tests/blob/master/config/preprod.yaml) and [config/prod.yaml](https://github.com/lafourchette/e2e-web-tests/blob/master/config/prod.yaml). The default domain is: _fr_FR_ |
 | -DwngURL      | Base URL of WebNextGen. | This value takes precedence over -Denvironment and -Ddomain, and it will set the base url of webnextgen. Example _-DwngURL=<https://www.thefork.com.ar/>_ |
-| -DtfmURL      | Base URL of TheForkManager. | This value takes precedence over -Denvironment and -Ddomain, and it will set the base url of tfm. Example _-DtfmURL=<https://manager.preprod.thefork.com.ar/>_ |
 | -DgridURL      | The URL of the Selenium Grid. | The grid must be running before executing the tests. If no value is provided, then the tests will be executed with the local browser installed in the machine. Example: _<http://127.0.0.1:4444/wd/hub>_ |
 | -Dthreads      | Number of threads used to run the tests. | This sets the number of threads to use for running tests in parallel. The default value is 1. |
 | --tests      | Allows to execute a single test class or test method. | To execute a single test class: _--tests wng.MapTests_. To execute a single test method: _--tests wng.MapTests.areaWithFewRestaurants_.|
