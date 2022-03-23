@@ -1,6 +1,6 @@
 ## Introduction
 
-This document covers the guidelines and conventions of the framework "**FRIDAY**". It serves as a complete guide on how FRIDAY can be standardized with some basic hard and fast rules. 
+This document covers the guidelines and conventions of the framework. It serves as a complete guide on how FRIDAY can be standardized with some basic hard and fast rules. 
 
 1. [Naming Conventions](#Naming-conventions)
 1. [Utilization of Test report and Log](#Utilization-of-Test-report-and-Log)
