@@ -133,7 +133,7 @@ The logger should have all the **low-level details** such as **before action, cu
 
 ## Multi-Language support and limitations on assertions
 
-FRIDAY supports multi-lingual WNG and TFM3. 
+This Framework supports multi-lingual. 
 
 * Sometimes, there are scenarios where we might want to assert the value which we get from the application to the expected value. Perform an assertion if and only the value is the same across all the languages. 
 
