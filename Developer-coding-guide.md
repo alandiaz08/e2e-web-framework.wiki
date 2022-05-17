@@ -169,7 +169,7 @@ ExplicitWaits - Explicit wait is a group of special waits defined in selenium to
 
 ## FluentInterface
 
-In FRIDAY, the test cases are constructed using an implementation methodology called **FluentInterface** where each method is chained to the previous one to create a flow. The aim of this is to improve the readability of the code.
+In e2e-web-framework, the test cases are constructed using an implementation methodology called **FluentInterface** where each method is chained to the previous one to create a flow. The aim of this is to improve the readability of the code.
 
 Example -
 
